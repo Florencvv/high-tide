@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="232" viewBox="0 0 1280 232" role="img" aria-labelledby="name">
+<title id="name">High Tide · Cinema Final</title>
+<defs>
+ <linearGradient id="lagoon" x2="1" y2=".36"><stop stop-color="#03466f"/><stop offset=".46" stop-color="#007da2"/><stop offset="1" stop-color="#09bcb4"/></linearGradient>
+ <linearGradient id="shell" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#bffbff"/></linearGradient>
+ <linearGradient id="gold" x2=".2" y2="1"><stop stop-color="#fff3a0"/><stop offset="1" stop-color="#ffab31"/></linearGradient>
+ <path id="spark" d="M0-15Q1-2 12 0Q1 2 0 15Q-2 2-12 0Q-1-2 0-15" fill="#fff5bb"/>
+ <path id="ray" d="M0-73V-86" stroke="#ffe293" stroke-width="4" stroke-linecap="round"/>
+ <g id="quad"><use href="#ray"/><use href="#ray" transform="rotate(15)"/><use href="#ray" transform="rotate(30)"/><use href="#ray" transform="rotate(45)"/><use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(75)"/></g>
+</defs>
+<rect width="1280" height="232" rx="22" fill="url(#lagoon)"/>
+<g fill="none" stroke="#9efcf6" opacity=".23">
+ <path d="M0 39Q226 185 434 51T895 47T1280 11M0 54Q229 200 435 62T896 56T1280 25M0 72Q229 218 436 74T897 66T1280 40"/>
+ <path d="M0 197Q213 46 407 166T844 175T1280 157M0 218Q213 61 408 180T844 190T1280 175M0 185Q225 29 405 151T841 161T1280 144"/>
+ <circle cx="92" cy="73" r="13"/><circle cx="317" cy="39" r="7"/><circle cx="921" cy="181" r="9"/><circle cx="1186" cy="75" r="12"/><circle cx="1211" cy="46" r="5"/>
+</g>
+<g transform="translate(217 116) rotate(-23)">
+ <circle r="65" fill="#024069" fill-opacity=".41" stroke="url(#gold)" stroke-width="4"/>
+ <use href="#quad"/><use href="#quad" transform="rotate(90)"/><use href="#quad" transform="rotate(180)"/><use href="#quad" transform="rotate(270)"/>
+ <path fill="url(#gold)" d="M-25 2Q-72-45-123-34Q-75-21-76 6Q-91 51-140 55Q-53 68-25 2M0-11Q-41-57-12-52L38-27M9 10Q-3 49-41 41L36 8"/>
+ <path fill="url(#shell)" d="M-63 2Q20-60 61-9Q74 13 43 23Q12 33-63 2"/>
+ <path fill="#ff5437" d="M-50-7L-29-19Q-20-10-24 15L-44 8Q-38 0-50-7M-2-26Q22-34 40-25Q52-13 34-8Q18 0 8-3Q-7-10-2-26M36 9Q42-9 60-10Q74 10 43 23Z"/>
+ <path fill="#0b466a" d="M-13 1Q4-8 9 2L20 11L13 22L-7 18Z"/>
+ <circle cx="43" cy="-7" r="9" stroke="#ffc752" stroke-width="3" fill="#022946"/><circle cx="45" cy="-10" r="3" fill="white"/>
+</g>
+<g text-anchor="middle" font-family="Verdana, DejaVu Sans, sans-serif" font-weight="bold">
+ <text x="640" y="130" font-size="95" letter-spacing="5" fill="#024a71" opacity=".55">HIGH TIDE</text>
+ <text x="640" y="125" font-size="95" letter-spacing="5" fill="url(#shell)">HIGH TIDE</text>
+ <text x="640" y="178" font-size="21" letter-spacing="9" fill="#fff4b1">CINEMA FINAL</text>
+</g>
+<g fill="none" stroke="url(#gold)" transform="translate(1078 117) rotate(12)">
+ <ellipse rx="53" ry="76" stroke-width="8"/><ellipse rx="43" ry="65" stroke-width="2"/>
+ <path d="M-119 26Q-48-21 7 11T138-22M-119 34Q-48-13 7 19T138-14" stroke-width="3"/>
+</g>
+<use href="#spark" x="331" y="139"/><use href="#spark" x="993" y="61"/><use href="#spark" x="1142" y="163"/><use href="#spark" x="89" y="171"/><use href="#spark" x="1083" y="97"/>
+</svg>
